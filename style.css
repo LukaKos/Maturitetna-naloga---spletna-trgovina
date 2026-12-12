@@ -70,12 +70,15 @@
     color: black;
 }
 
-
-
-
 .polpol
 {
     margin: 0;
     min-height: 100vh;
     background: linear-gradient(to right, #17191d 50%, white 50%);
+}
+
+.prijava
+{
+    color: white;
+    padding: 200px;
 }
